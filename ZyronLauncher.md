@@ -5,7 +5,6 @@ This is the centralized repository wiki for **Zyron Launcher**, managed directly
 ## 👑 Project Ownership & Administration
 Zyron Launcher is a proprietary, closed-source mobile application owned, developed, and managed entirely by:
 * **Saif Khan** (Owner / Lead Developer)
-* **Roller Gaming** (Co-Owner / Partner)
 
 Any other third-party distribution channel or individual claiming ownership of this launcher is completely unofficial and unauthorized.
 
@@ -13,7 +12,7 @@ Any other third-party distribution channel or individual claiming ownership of t
 Zyron Launcher is an advanced utility tool customized for Android devices, allowing users to run Minecraft Java Edition smoothly on mobile hardware.
 
 * **Project Type:** Proprietary / Closed Source
-* **Founders:** Saif Khan & Roller Gaming
+* **Founders:** Saif Khan
 * **Platform:** Android OS
 
 ## 🔗 Official Networks & Channels
